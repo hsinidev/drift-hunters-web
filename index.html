@@ -1,0 +1,218 @@
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-912D4ZR2HV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-912D4ZR2HV');
+</script>
+
+<!-- Robust Anti-Reload (Blocking Live Server) -->
+<script>
+(function() {
+    const block = (m) => console.log("Blocking reload attempt: " + m);
+    try {
+        // Simple override
+        window.location.reload = function() { block("location.reload"); };
+        window.history.go = function() { block("history.go"); };
+        window.location.replace = function() { block("location.replace"); };
+        
+        // Prevent meta refresh
+        const preventRefresh = () => {
+            const refresh = document.querySelector('meta[http-equiv="refresh"]');
+            if (refresh) {
+                console.log("Blocking meta refresh");
+                refresh.remove();
+            }
+        };
+        setInterval(preventRefresh, 1000);
+
+        // Block beforeunload popup if it exists
+        window.addEventListener('beforeunload', (event) => {
+            event.stopImmediatePropagation();
+        }, true);
+
+    } catch(e) { console.error("Reload fix error:", e); }
+})();
+</script>
+
+    <!-- <script src="js/unity-mod.js"></script> -->
+    <script src="TemplateData/UnityProgress.js"></script>
+    <!-- <script src="Build/UnityLoader.js"></script> -->
+    <script src="Build/UnityLoader2019.js"></script>
+    <script>
+      var gameInstance = UnityLoader.instantiate(
+        "gameContainer",
+        "Build/drift-hunters.json",
+        {
+            onProgress: UnityProgress,Module:{
+                onRuntimeInitialized: function() {
+                    UnityProgress(gameInstance, "complete")
+                }
+            }
+        });
+
+      function fixGameView() {
+            const gameView= document.getElementById("gameView");
+            if (gameView.clientHeight> gameView.clientWidth) {
+                gameView.style.height= Math.floor(gameView.clientWidth)+ "px";
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            margin: 0px;
+            padding:0px;
+        }
+    </style>
+
+    <meta property="og:title" content="Drift Hunters Web - Play Online for Free">
+    <meta property="og:description" content="Play Drift Hunters Web online for free. Unblocked and available on all devices. Experience the best Drift Hunters Web gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/drift-hunters-web/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Drift Hunters Web",
+  "description": "Play Drift Hunters Web online for free. Unblocked and available on all devices. Experience the best Drift Hunters Web gameplay now!",
+  "url": "https://unlockedgames.io/drift-hunters-web/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Drift Hunters Web - Play Online for Free">
+    <meta property="og:description" content="Play Drift Hunters Web online for free. Unblocked and available on all devices. Experience the best Drift Hunters Web gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/drift-hunters-web/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Drift Hunters Web",
+  "description": "Play Drift Hunters Web online for free. Unblocked and available on all devices. Experience the best Drift Hunters Web gameplay now!",
+  "url": "https://unlockedgames.io/drift-hunters-web/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true
+}</script>
+
+    <meta property="og:title" content="Drift Hunters Web - Play Online for Free">
+    <meta property="og:description" content="Play Drift Hunters Web online for free. Unblocked and available on all devices. Experience the best Drift Hunters Web gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/drift-hunters-web/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Drift Hunters Web",
+  "description": "Play Drift Hunters Web online for free. Unblocked and available on all devices. Experience the best Drift Hunters Web gameplay now!",
+  "url": "https://unlockedgames.io/drift-hunters-web/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  }
+}</script>
+
+    <meta property="og:title" content="Drift Hunters Web - Play Online for Free">
+    <meta property="og:description" content="Play Drift Hunters Web online for free. Unblocked and available on all devices. Experience the best Drift Hunters Web gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/drift-hunters-web/">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Drift Hunters Web",
+  "description": "Play Drift Hunters Web online for free. Unblocked and available on all devices. Experience the best Drift Hunters Web gameplay now!",
+  "url": "https://unlockedgames.io/drift-hunters-web/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hsinidev"
+  }
+}</script>
+</head>
+<body style="overflow:hidden; margin:0; padding:0;" onload="fixGameView()">
+    <div id="gameView" class="webgl-content" style="position: absolute; width: 100%; height: 100%; margin: 0px; padding:0px;">
+        <div id="gameContainer" style="width: 100%; height: 100%; margin: 0px; padding:0px;"></div>
+        <!--<div class="footer">
+            <div class="webgl-logo"></div>
+            <div class="fullscreen" onclick="gameInstance.SetFullscreen(1)"></div>
+            <div class="title">Drift Hunters</div>
+        </div>-->
+    </div>
+    <script src="./patch/null.js?js/analytics_ubg_v1_4.js"></script>
+    <script src="./patch/null.js?js/ubg235_client_v1_2.js"></script>
+    <!-- <script src="js/ubg44.js"></script> -->
+
+<!-- SEO CONTENT (Hidden) -->
+<div class="seo-generated-content" style="display:none; visibility:hidden;">
+<h1>Drift Hunters Web: A Comprehensive Guide</h1>
+
+<h2>Game Overview</h2>
+<p>Drift Hunters Web is a browser-based game where players take on the role of a drift hunter, tasked with navigating through a futuristic world to collect rare drift points while avoiding obstacles and rival hunters.</p>
+
+<h2>How to Play</h2>
+<ul>
+<li>The game is played in a virtual world, consisting of multiple levels that can be navigated using mouse controls.</li>
+<li>The objective is to collect drift points by drifting through the levels while avoiding obstacles, such as spikes, pits, and other hazards.</li>
+<li>Players must also contend with rival hunters who are also trying to collect drift points.</li>
+</ul>
+
+<p>To play the game, simply open the browser tab and start navigating through the levels. Use your mouse to control your character and avoid obstacles while collecting drift points.</p>
+
+<h2>Tips and Tricks for Success</h2>
+<ul>
+<li>Mastering drifting is key to success in Drift Hunters Web. Learn to control your vehicle's speed and direction by using the mouse wheel and adjusting the acceleration and braking.</li>
+<li>Use the map view to plan your route and avoid obstacles before they appear on the screen.</li>
+<li>Stay alert and focused, as rival hunters can appear at any time.</li>
+<li>Experiment with different drifting techniques to find what works best for you.</li>
+</ul>
+
+<h2>Why You Should Play It</h2>
+<p>Drift Hunters Web offers a unique blend of exploration, strategy, and competition that makes it an exciting and engaging experience. Here are just a few reasons why you should give the game a try:</p>
+
+<ul>
+<li>Immersive gameplay with stunning visuals and addictive drifting mechanics.</li>
+<li>Relaxing and challenging to play at the same time, making it perfect for players of all ages and skill levels.</li>
+<li>Compete against other players online or challenge your friends to become the ultimate drift hunter.</li>
+</ul>
+
+<h3>Conclusion</h3>
+<p>Drift Hunters Web is a must-play browser game that offers hours of entertainment and excitement. With its engaging gameplay, stunning visuals, and addictive drifting mechanics, it's no wonder this game has captured the hearts of many players around the world.</p>
+</div>
+<script>
+    // Silently block specific Live Server reload triggers if possible
+    
+</script>
+</body>
+</html>
